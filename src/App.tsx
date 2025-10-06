@@ -1,21 +1,14 @@
-import { Routes, Route } from "react-router-dom"
-import Home from "./pages/Home"
-import Login from "./pages/Login"
-import Register from "./pages/Register"
-import NotFound from "./pages/NotFound"
+import { AuthProvider } from './context/AuthContext';
+import { AllRoutes } from './routes/AllRoutes';
 
 function App() {
-
   return (
-    <div className="grid place-items-center h-screen">
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/login" element={<Login />} />
-        <Route path="/register" element={<Register />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+    <div className="min-h-screen bg-gradient-to-br from-blue-100 to-pink-100">
+      <AuthProvider>
+        <AllRoutes />
+      </AuthProvider>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
