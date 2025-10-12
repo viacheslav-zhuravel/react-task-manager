@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { signOut } from 'firebase/auth';
 import { auth } from '../utils/firebaseConfig';
 import { useAuth } from '../context/AuthContext';
@@ -21,9 +21,9 @@ const Navbar = () => {
   return (
     <nav className="bg-gray-200 bg-opacity-80 text-black px-10 py-4 flex justify-between items-center shadow">
       <div className="flex space-x-10">
-        <a href="#">Add task</a>
-        <a href="#">All tasks</a>
-        <a href="#">Settings</a>
+        <Link to="#">Add task</Link>
+        <Link to="#">All tasks</Link>
+        <Link to="#">Settings</Link>
       </div>
       {user && (
         <div className="flex items-center">

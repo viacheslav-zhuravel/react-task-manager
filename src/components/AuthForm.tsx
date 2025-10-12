@@ -7,7 +7,7 @@ import {
   signInWithPopup,
 } from 'firebase/auth';
 import { auth, googleProvider } from '../utils/firebaseConfig';
-import { useNavigate } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { FcGoogle } from 'react-icons/fc';
 // form data structure
 type UserData = {
@@ -169,16 +169,16 @@ const AuthForm = (props: AuthFormProps) => {
         {props.isRegistered ? (
           <>
             Don't have an account?{' '}
-            <a href="/register" className="font-medium text-blue-600 hover:underline">
+            <Link to="/register" className="font-medium text-blue-600 hover:underline">
               Register
-            </a>
+            </Link>
           </>
         ) : (
           <>
             Already have an account?{' '}
-            <a href="/login" className="font-medium text-blue-600 hover:underline">
+            <Link to="/login" className="font-medium text-blue-600 hover:underline">
               Login
-            </a>
+            </Link>
           </>
         )}
       </div>
