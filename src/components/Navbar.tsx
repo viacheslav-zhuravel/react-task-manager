@@ -22,7 +22,7 @@ const Navbar = () => {
     <nav className="bg-gray-200 bg-opacity-80 text-black px-10 py-4 flex justify-between items-center shadow">
       <div className="flex space-x-10">
         <Link to="#">Add task</Link>
-        <Link to="#">All tasks</Link>
+        <Link to="/">All tasks</Link>
         <Link to="#">Settings</Link>
       </div>
       {user && (
